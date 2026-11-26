@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/polycythemia-vera-workbench",
+  "title": "小真宝工作台 · 真性红细胞增多症",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/polycythemia-vera-workbench",
+  "description": "真性红细胞增多症（PV · JAK2 V617F/Exon 12）患者与照护者工作台：HCT 45%目标与放血补铁红线、JAK2 VAF%追踪、罗培干扰素/芦可替尼治疗泳道与临床研究匹配",
+  "slug": "polycythemia-vera",
+  "targetUsers": "真性红细胞增多症（PV）患者及照护者",
+  "scenario": "JAK2分子负荷与骨髓活检建档、HCT<45%与放血/铁蛋白监测、罗培干扰素或芦可替尼随访、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "JAK2分子与病理建档",
+    "HCT45%与血象铁蛋白双轨监测",
+    "放血与降细胞治疗随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}

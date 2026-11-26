@@ -1,0 +1,5 @@
+- insert:
+    - id: polycythemia-vera-main
+      name: "@xyb-community/polycythemia-vera-workbench"
+      config:
+        root: !!js dshHomePath('polycythemia-vera')

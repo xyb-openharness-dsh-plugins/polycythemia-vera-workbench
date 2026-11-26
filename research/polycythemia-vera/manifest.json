@@ -1,0 +1,72 @@
+{
+  "topic": "polycythemia vera (PV / JAK2 V617F / ropeginterferon / ruxolitinib)",
+  "year": "2026",
+  "snapshotDate": "2026-11-27",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "polycythemia vera",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "polycythemia vera OR ropeginterferon OR ruxolitinib",
+      "note": "联合检索"
+    },
+    {
+      "keyword": "ropeginterferon polycythemia vera",
+      "note": "罗培干扰素"
+    },
+    {
+      "keyword": "rusfertide polycythemia vera",
+      "note": "铁调素模拟物"
+    },
+    {
+      "keyword": "真性红细胞增多症",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 55,
+  "relevantCount": 30,
+  "dbCount": 55,
+  "sourceStatusRows": 35,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "SUCCESS"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "0526564791fef9a8b1923b99ea257f8a96178f0932033e42d1744c4811330926"
+    },
+    "polycythemia_vera_trials_2026.sqlite": {
+      "sha256": "13bf1fee63b1e7186f4f8ef082356d579d12f7a9be874976a34940aed648c57e"
+    }
+  }
+}
